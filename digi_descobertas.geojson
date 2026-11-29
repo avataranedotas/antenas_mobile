@@ -85273,13 +85273,12 @@
   "id": "node/10028357268",
   "properties": {
     "MCC": "268",
-    "MNC": "02;03",
+    "MNC": "02;03;06",
     "check_date": "2024-11-28",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Investigar se tem o eNb 8727 da MEO",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "DIGI;NOS",
+    "operator": "DIGI;NOS;MEO",
     "owner": "Cellnex",
     "id": "node/10028357268"
   },
@@ -114805,6 +114804,26 @@
     "coordinates": [
       -8.4289749,
       40.2092053
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14430624510",
+  "properties": {
+    "MCC": "268",
+    "MNC": "02",
+    "communication:mobile_phone": "yes",
+    "location": "roof",
+    "man_made": "antenna",
+    "operator": "DIGI",
+    "id": "node/14430624510"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.7754743,
+      40.1257103
     ]
   }
 }
