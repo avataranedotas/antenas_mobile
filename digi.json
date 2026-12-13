@@ -13492,7 +13492,8 @@
     "location": "wall",
     "man_made": "antenna",
     "operator": "vodafone P;DIGI",
-    "owner": "Vantage Towers"
+    "owner": "Vantage Towers",
+    "ref": "LIVT06196"
   }
 },
 {
@@ -28352,8 +28353,8 @@
 {
   "type": "node",
   "id": 9606064953,
-  "lat": 40.1575960,
-  "lon": -8.1331860,
+  "lat": 40.1575422,
+  "lon": -8.1330921,
   "tags": {
     "MCC": "268",
     "MNC": "01;02;03",
@@ -51446,13 +51447,12 @@
   "lon": -9.3002452,
   "tags": {
     "MCC": "268",
-    "MNC": "02;03",
-    "check_date": "2024-10-28",
+    "MNC": "02",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Verificar se a MEO se está a mudar para este local",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "DIGI;NOS",
+    "operator": "DIGI",
     "owner": "Cellnex",
     "ref": "LICX00550"
   }
@@ -57355,8 +57355,8 @@
 {
   "type": "node",
   "id": 9975870551,
-  "lat": 41.4287317,
-  "lon": -8.2690396,
+  "lat": 41.4287382,
+  "lon": -8.2688945,
   "tags": {
     "MCC": "268",
     "MNC": "02;06",
@@ -63278,6 +63278,22 @@
 },
 {
   "type": "node",
+  "id": 10026991984,
+  "lat": 41.1572287,
+  "lon": -8.6094086,
+  "tags": {
+    "MCC": "268",
+    "MNC": "01;02;03",
+    "check_date": "2026-11-28",
+    "communication:mobile_phone": "yes",
+    "location": "roof",
+    "man_made": "antenna",
+    "operator": "vodafone P;DIGI;NOS",
+    "owner": "CellNex"
+  }
+},
+{
+  "type": "node",
   "id": 10026991985,
   "lat": 41.1481569,
   "lon": -8.6138896,
@@ -64217,6 +64233,7 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem MEO",
     "location": "roof",
     "man_made": "mast",
     "operator": "DIGI;NOS",
@@ -84750,12 +84767,13 @@
   "tags": {
     "MCC": "268",
     "MNC": "02",
+    "check_date": "2026-10-28",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Confirmar se está mesmo aqui",
     "location": "roof",
     "man_made": "antenna",
     "operator": "DIGI",
-    "owner": "DIGI"
+    "owner": "DIGI",
+    "ref": "PO05219"
   }
 },
 {
@@ -85455,6 +85473,21 @@
     "man_made": "antenna",
     "operator": "DIGI",
     "ref": "LI04952"
+  }
+},
+{
+  "type": "node",
+  "id": 14484930558,
+  "lat": 38.7642649,
+  "lon": -9.2315036,
+  "tags": {
+    "MCC": "268",
+    "MNC": "02",
+    "communication:mobile_phone": "yes",
+    "location": "roof",
+    "man_made": "antenna",
+    "operator": "DIGI",
+    "ref": "LI02402"
   }
 }
 

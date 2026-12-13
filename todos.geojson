@@ -35876,6 +35876,7 @@
     "man_made": "antenna",
     "operator": "vodafone P;DIGI",
     "owner": "Vantage Towers",
+    "ref": "LIVT06196",
     "id": "node/9478176025"
   },
   "geometry": {
@@ -75565,8 +75566,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -8.133186,
-      40.157596
+      -8.1330921,
+      40.1575422
     ]
   }
 },
@@ -86240,18 +86241,19 @@
     "MCC": "268",
     "MNC": "03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem ran-sharing",
     "location": "roof",
     "man_made": "antenna",
     "operator": "NOS",
-    "owner": "NOS",
+    "owner": "CellNex",
     "ref": "DVR004",
     "id": "node/9632103991"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -7.5740108,
-      41.6336567
+      -7.574106,
+      41.6335855
     ]
   }
 },
@@ -132598,13 +132600,12 @@
   "id": "node/9912764577",
   "properties": {
     "MCC": "268",
-    "MNC": "02;03",
-    "check_date": "2024-10-28",
+    "MNC": "02",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Verificar se a MEO se está a mudar para este local",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "DIGI;NOS",
+    "operator": "DIGI",
     "owner": "Cellnex",
     "ref": "LICX00550",
     "id": "node/9912764577"
@@ -132622,13 +132623,14 @@
   "id": "node/9912764578",
   "properties": {
     "MCC": "268",
-    "MNC": "06",
-    "check_date": "2024-08-28",
+    "MNC": "03;06",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "MEO",
+    "operator": "NOS;MEO",
     "owner": "Cellnex",
+    "ref": "MLB619",
     "id": "node/9912764578"
   },
   "geometry": {
@@ -148715,6 +148717,7 @@
     "man_made": "mast",
     "material": "metal",
     "operator": "vodafone P",
+    "operator:wikidata": "Q3562042",
     "owner": "Vantage Towers",
     "tower:construction": "guyed_lattice",
     "tower:type": "communication",
@@ -148723,8 +148726,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -8.268493,
-      41.4290309
+      -8.2686709,
+      41.4290569
     ]
   }
 },
@@ -148746,8 +148749,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -8.2690396,
-      41.4287317
+      -8.2688945,
+      41.4287382
     ]
   }
 },
@@ -163268,13 +163271,13 @@
   "id": "node/10026991984",
   "properties": {
     "MCC": "268",
-    "MNC": "01;03",
-    "check_date": "2024-07-28",
+    "MNC": "01;02;03",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "vodafone P;NOS",
-    "owner": "NOS",
+    "operator": "vodafone P;DIGI;NOS",
+    "owner": "CellNex",
     "id": "node/10026991984"
   },
   "geometry": {
@@ -166051,6 +166054,7 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem MEO",
     "location": "roof",
     "man_made": "mast",
     "operator": "DIGI;NOS",
@@ -179134,7 +179138,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "01",
-    "check_date": "2024-10-28",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
@@ -183414,6 +183418,7 @@
     "MCC": "268",
     "MNC": "01",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem DIGI",
     "man_made": "mast",
     "material": "metal",
     "operator": "vodafone P",
@@ -186291,12 +186296,12 @@
   "id": "node/10158173164",
   "properties": {
     "MCC": "268",
-    "MNC": "01",
-    "check_date": "2023-03-30",
+    "MNC": "01;03",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "vodafone P",
+    "operator": "vodafone P;NOS",
     "owner": "Vantage Towers",
     "id": "node/10158173164"
   },
@@ -220309,28 +220314,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/10847440568",
-  "properties": {
-    "MCC": "268",
-    "MNC": "03",
-    "check_date": "2023-03-30",
-    "communication:mobile_phone": "yes",
-    "location": "wall",
-    "man_made": "antenna",
-    "operator": "NOS",
-    "owner": "NOS",
-    "id": "node/10847440568"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.4616961,
-      38.839624
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/10847722523",
   "properties": {
     "MCC": "268",
@@ -253457,12 +253440,13 @@
   "properties": {
     "MCC": "268",
     "MNC": "02",
+    "check_date": "2026-10-28",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Confirmar se está mesmo aqui",
     "location": "roof",
     "man_made": "antenna",
     "operator": "DIGI",
     "owner": "DIGI",
+    "ref": "PO05219",
     "id": "node/14067055664"
   },
   "geometry": {
@@ -255864,6 +255848,27 @@
     "coordinates": [
       -9.219313,
       38.8160834
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484930558",
+  "properties": {
+    "MCC": "268",
+    "MNC": "02",
+    "communication:mobile_phone": "yes",
+    "location": "roof",
+    "man_made": "antenna",
+    "operator": "DIGI",
+    "ref": "LI02402",
+    "id": "node/14484930558"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.2315036,
+      38.7642649
     ]
   }
 }
