@@ -20748,6 +20748,23 @@
 },
 {
   "type": "node",
+  "id": 9543845371,
+  "lat": 37.0695961,
+  "lon": -8.0979634,
+  "tags": {
+    "MCC": "268",
+    "MNC": "01;02;03",
+    "communication:mobile_phone": "yes",
+    "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
+    "location": "roof",
+    "man_made": "antenna",
+    "operator": "vodafone P;DIGI;NOS",
+    "owner": "Vantage Towers",
+    "ref": "VFA313;FAVT04348"
+  }
+},
+{
+  "type": "node",
   "id": 9545877947,
   "lat": 38.6604830,
   "lon": -9.1750279,
@@ -47930,11 +47947,13 @@
   "tags": {
     "MCC": "268",
     "MNC": "01;02;03;06",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "man_made": "mast",
     "operator": "vodafone P;DIGI;NOS;MEO",
     "owner": "Vantage Towers",
+    "ref": "AZVT04658",
     "tower:construction": "freestanding",
     "tower:type": "communication"
   }
@@ -64230,13 +64249,14 @@
   "lon": -9.3496836,
   "tags": {
     "MCC": "268",
-    "MNC": "01;02;03",
+    "MNC": "01;02;03;06",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "man_made": "mast",
     "material": "metal",
-    "operator": "vodafone P;DIGI;NOS",
+    "operator": "vodafone P;DIGI;NOS;MEO",
     "owner": "Cellnex",
-    "ref": "LICX02135",
+    "ref": "LICX02135;19LO004",
     "tower:construction": "freestanding",
     "tower:type": "communication"
   }
@@ -72256,6 +72276,7 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Confirmar visualmente DIGI",
     "man_made": "mast",
     "material": "metal",
     "operator": "DIGI;NOS",
@@ -74020,6 +74041,27 @@
     "operator": "vodafone P;DIGI;NOS",
     "owner": "Cellnex",
     "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 10713024593,
+  "lat": 41.5113190,
+  "lon": -8.7727144,
+  "tags": {
+    "MCC": "268",
+    "MNC": "01;02;03",
+    "check_date": "2023-05-30",
+    "communication:mobile_phone": "yes",
+    "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
+    "location": "roof",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "vodafone P;DIGI;NOS",
+    "owner": "NOS",
+    "ref": "BRCX00534",
+    "tower:construction": "guyed_tube",
     "tower:type": "communication"
   }
 },
@@ -85550,7 +85592,8 @@
     "location": "roof",
     "man_made": "antenna",
     "operator": "DIGI",
-    "owner": "DIGI"
+    "owner": "DIGI",
+    "ref": "ST06269"
   }
 }
 

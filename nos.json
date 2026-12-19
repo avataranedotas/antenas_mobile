@@ -21438,14 +21438,14 @@
   "lon": -8.0979634,
   "tags": {
     "MCC": "268",
-    "MNC": "01;03",
+    "MNC": "01;02;03",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "location": "roof",
     "man_made": "antenna",
-    "operator": "vodafone P;NOS",
+    "operator": "vodafone P;DIGI;NOS",
     "owner": "Vantage Towers",
-    "ref": "VFA313"
+    "ref": "VFA313;FAVT04348"
   }
 },
 {
@@ -49216,11 +49216,13 @@
   "tags": {
     "MCC": "268",
     "MNC": "01;02;03;06",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "man_made": "mast",
     "operator": "vodafone P;DIGI;NOS;MEO",
     "owner": "Vantage Towers",
+    "ref": "AZVT04658",
     "tower:construction": "freestanding",
     "tower:type": "communication"
   }
@@ -61590,13 +61592,14 @@
   "lon": -9.3496836,
   "tags": {
     "MCC": "268",
-    "MNC": "01;02;03",
+    "MNC": "01;02;03;06",
+    "check_date": "2026-11-28",
     "communication:mobile_phone": "yes",
     "man_made": "mast",
     "material": "metal",
-    "operator": "vodafone P;DIGI;NOS",
+    "operator": "vodafone P;DIGI;NOS;MEO",
     "owner": "Cellnex",
-    "ref": "LICX02135",
+    "ref": "LICX02135;19LO004",
     "tower:construction": "freestanding",
     "tower:type": "communication"
   }
@@ -72165,6 +72168,7 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Confirmar visualmente DIGI",
     "man_made": "mast",
     "material": "metal",
     "operator": "DIGI;NOS",
@@ -74412,16 +74416,16 @@
   "lon": -8.7727144,
   "tags": {
     "MCC": "268",
-    "MNC": "01;03",
+    "MNC": "01;02;03",
     "check_date": "2023-05-30",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Investigar se tem DIGI",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "location": "roof",
     "man_made": "mast",
     "material": "metal",
-    "operator": "vodafone P;NOS",
+    "operator": "vodafone P;DIGI;NOS",
     "owner": "NOS",
+    "ref": "BRCX00534",
     "tower:construction": "guyed_tube",
     "tower:type": "communication"
   }
@@ -89003,6 +89007,20 @@
     "ref": "VCO086",
     "tower:construction": "lattice",
     "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 14503580801,
+  "lat": 39.5582332,
+  "lon": -8.9779249,
+  "tags": {
+    "MCC": "268",
+    "MNC": "03",
+    "communication:mobile_phone": "yes",
+    "location": "indoor",
+    "man_made": "antenna",
+    "operator": "NOS"
   }
 }
 
