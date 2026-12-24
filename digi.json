@@ -1,6 +1,6 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
@@ -16654,6 +16654,24 @@
     "operator": "DIGI;MEO",
     "owner": "Cellnex",
     "ref": "SACX02932;01LS252",
+    "tower:construction": "freestanding",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 9500755023,
+  "lat": 38.9128386,
+  "lon": -8.7876954,
+  "tags": {
+    "MCC": "268",
+    "MNC": "01;02;03;06",
+    "communication:mobile_phone": "yes",
+    "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
+    "man_made": "mast",
+    "operator": "vodafone P;DIGI;NOS;MEO",
+    "owner": "Vantage Towers",
+    "ref": "VSA065",
     "tower:construction": "freestanding",
     "tower:type": "communication"
   }
