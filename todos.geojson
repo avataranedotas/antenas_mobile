@@ -2345,6 +2345,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "02;06",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "communication:television": "yes",
     "communications_transponder:access": "Public",
@@ -26338,11 +26339,13 @@
   "properties": {
     "MCC": "268",
     "MNC": "01;03",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "man_made": "mast",
     "operator": "vodafone P;NOS",
     "owner": "Vantage Towers",
+    "ref": "VBJ098",
     "tower:construction": "freestanding",
     "tower:type": "communication",
     "id": "node/9374731785"
@@ -54874,11 +54877,12 @@
   "properties": {
     "MCC": "268",
     "MNC": "06",
-    "check_date": "2023-08-30",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "man_made": "mast",
     "operator": "MEO",
-    "owner": "MEO",
+    "owner": "CellNex",
+    "ref": "06AL023",
     "tower:construction": "lattice",
     "tower:type": "communication",
     "id": "node/9543784792"
@@ -159113,7 +159117,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "03",
-    "check_date": "2024-10-28",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "mast",
@@ -166033,7 +166037,6 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
-    "communication:mobile_phone:note": "Investigar se tem MEO",
     "location": "roof",
     "man_made": "mast",
     "operator": "DIGI;NOS",
@@ -170822,6 +170825,7 @@
     "MCC": "268",
     "MNC": "02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem emissão VDF",
     "man_made": "mast",
     "operator": "DIGI;NOS",
     "owner": "Cellnex",
@@ -178553,7 +178557,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "01",
-    "check_date": "2024-10-28",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
@@ -248621,7 +248625,6 @@
   "properties": {
     "colour": "green",
     "communication:mobile_phone": "yes",
-    "fixme": "Move to correct location",
     "man_made": "mast",
     "material": "metal",
     "owner": "Cellnex",
@@ -248632,8 +248635,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -7.6695782,
-      37.5708413
+      -7.6719587,
+      37.5655625
     ]
   }
 },
@@ -255952,6 +255955,74 @@
     "coordinates": [
       -8.9779249,
       39.5582332
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14524092586",
+  "properties": {
+    "MCC": "268",
+    "MNC": "06",
+    "check_date": "2026-12-28",
+    "communication:mobile_phone": "yes",
+    "location": "roof",
+    "man_made": "antenna",
+    "mimics": "chimney",
+    "operator": "MEO",
+    "id": "node/14524092586"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -9.3291521,
+      38.7955725
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14524153904",
+  "properties": {
+    "MCC": "268",
+    "MNC": "01",
+    "communication:mobile_phone": "yes",
+    "location": "wall",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "vodafone P",
+    "owner": "Vantage Towers",
+    "tower:construction": "guyed_tube",
+    "tower:type": "communication",
+    "id": "node/14524153904"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.0466028,
+      37.9075129
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14524173782",
+  "properties": {
+    "check_date": "2026-12-28",
+    "colour": "green",
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "material": "metal",
+    "owner": "CellNex",
+    "tower:construction": "freestanding",
+    "tower:type": "communication",
+    "id": "node/14524173782"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -7.4861818,
+      37.6991971
     ]
   }
 }

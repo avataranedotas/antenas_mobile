@@ -14371,11 +14371,13 @@
   "properties": {
     "MCC": "268",
     "MNC": "01;03",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "man_made": "mast",
     "operator": "vodafone P;NOS",
     "owner": "Vantage Towers",
+    "ref": "VBJ098",
     "tower:construction": "freestanding",
     "tower:type": "communication",
     "id": "node/9374731785"
@@ -84323,7 +84325,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "01",
-    "check_date": "2024-10-28",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
@@ -126611,6 +126613,30 @@
     "coordinates": [
       -8.6192143,
       41.1474835
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14524153904",
+  "properties": {
+    "MCC": "268",
+    "MNC": "01",
+    "communication:mobile_phone": "yes",
+    "location": "wall",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "vodafone P",
+    "owner": "Vantage Towers",
+    "tower:construction": "guyed_tube",
+    "tower:type": "communication",
+    "id": "node/14524153904"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.0466028,
+      37.9075129
     ]
   }
 }
