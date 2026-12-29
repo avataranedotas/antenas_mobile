@@ -65248,6 +65248,7 @@
     "MCC": "268",
     "MNC": "01;02;03",
     "communication:mobile_phone": "yes",
+    "communication:mobile_phone:note": "Investigar se tem MEO",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "location": "roof",
     "man_made": "antenna",
@@ -103761,29 +103762,6 @@
     "coordinates": [
       -9.4690796,
       38.8215045
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/9668842644",
-  "properties": {
-    "MCC": "268",
-    "MNC": "03",
-    "communication:mobile_phone": "yes",
-    "man_made": "mast",
-    "material": "metal",
-    "operator": "NOS",
-    "owner": "NOS",
-    "tower:construction": "freestanding",
-    "tower:type": "communication",
-    "id": "node/9668842644"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -9.4379205,
-      38.83382
     ]
   }
 },
@@ -221632,6 +221610,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "02;06",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "location": "roof",
     "man_made": "antenna",
@@ -232944,12 +232923,13 @@
   "id": "node/11964346315",
   "properties": {
     "MCC": "268",
-    "MNC": "02",
+    "MNC": "02;03;06",
+    "check_date": "2026-12-28",
     "colour": "green",
     "communication:mobile_phone": "yes",
     "man_made": "mast",
     "material": "metal",
-    "operator": "DIGI",
+    "operator": "DIGI;NOS;MEO",
     "owner": "Cellnex",
     "tower:construction": "freestanding",
     "tower:type": "communication",
@@ -253269,7 +253249,7 @@
   "properties": {
     "MCC": "268",
     "MNC": "01;03",
-    "check_date": "2026-06-28",
+    "check_date": "2026-12-28",
     "communication:mobile_phone": "yes",
     "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
     "location": "roof",
@@ -256023,6 +256003,51 @@
     "coordinates": [
       -7.4861818,
       37.6991971
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14531149478",
+  "properties": {
+    "MCC": "268",
+    "MNC": "06",
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "MEO",
+    "tower:construction": "guyed_tube",
+    "tower:type": "communication",
+    "id": "node/14531149478"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.4521549,
+      40.3767408
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14531181571",
+  "properties": {
+    "MCC": "268",
+    "MNC": "01;03",
+    "communication:mobile_phone": "yes",
+    "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "vodafone P;NOS",
+    "tower:construction": "freestanding",
+    "tower:type": "communication",
+    "id": "node/14531181571"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -8.3829722,
+      39.524
     ]
   }
 }

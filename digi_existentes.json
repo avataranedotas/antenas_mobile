@@ -1,6 +1,6 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
@@ -41639,23 +41639,6 @@
 },
 {
   "type": "node",
-  "id": 9668842644,
-  "lat": 38.8338200,
-  "lon": -9.4379205,
-  "tags": {
-    "MCC": "268",
-    "MNC": "03",
-    "communication:mobile_phone": "yes",
-    "man_made": "mast",
-    "material": "metal",
-    "operator": "NOS",
-    "owner": "NOS",
-    "tower:construction": "freestanding",
-    "tower:type": "communication"
-  }
-},
-{
-  "type": "node",
   "id": 9668842646,
   "lat": 38.8541143,
   "lon": -9.3853085,
@@ -64589,22 +64572,6 @@
     "man_made": "antenna",
     "operator": "vodafone P;NOS",
     "owner": "Vantage Towers"
-  }
-},
-{
-  "type": "node",
-  "id": 10078507342,
-  "lat": 41.0970036,
-  "lon": -7.8102104,
-  "tags": {
-    "communication:mobile_phone": "no",
-    "location": "roof",
-    "man_made": "mast",
-    "material": "metal",
-    "old_operator": "vodafone P",
-    "owner": "Vantage Towers",
-    "tower:construction": "guyed_tube",
-    "tower:type": "communication"
   }
 },
 {
@@ -104559,6 +104526,39 @@
     "operator": "vodafone P",
     "owner": "Vantage Towers",
     "tower:construction": "guyed_tube",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 14531149478,
+  "lat": 40.3767408,
+  "lon": -8.4521549,
+  "tags": {
+    "MCC": "268",
+    "MNC": "06",
+    "communication:mobile_phone": "yes",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "MEO",
+    "tower:construction": "guyed_tube",
+    "tower:type": "communication"
+  }
+},
+{
+  "type": "node",
+  "id": 14531181571,
+  "lat": 39.5240000,
+  "lon": -8.3829722,
+  "tags": {
+    "MCC": "268",
+    "MNC": "01;03",
+    "communication:mobile_phone": "yes",
+    "communication:mobile_phone:ran_sharing": "vodafone P;NOS",
+    "man_made": "mast",
+    "material": "metal",
+    "operator": "vodafone P;NOS",
+    "tower:construction": "freestanding",
     "tower:type": "communication"
   }
 }
